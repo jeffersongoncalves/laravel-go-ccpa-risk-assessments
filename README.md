@@ -2,6 +2,10 @@
 
 # Laravel Go CCPA Risk Assessments
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-risk-assessments?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-risk-assessments/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-risk-assessments/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-risk-assessments/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-ccpa-risk-assessments?style=flat-square)](LICENSE.md)
+
 CCPA/CPRA risk assessments (CCPA Regulations §§7150-7157) for [Laravel for Go](https://go.laravel.com): describe a processing activity's purpose and necessity, score its risks (likelihood x impact, 1 to 3, LINDDUN threats) before and after the safeguards, record the reviewers' opinion, approve it, review it at least every three years and record its submission to the California Privacy Protection Agency. `Candidates` lists the [laravel-go-ccpa-notices](https://github.com/jeffersongoncalves/laravel-go-ccpa-notices) activities that likely need one (§7150(b)).
 
 Go port of [jeffersongoncalves/laravel-ccpa-risk-assessments](https://github.com/jeffersongoncalves/laravel-ccpa-risk-assessments).
